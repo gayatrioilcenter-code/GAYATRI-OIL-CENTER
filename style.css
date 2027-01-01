@@ -1,0 +1,47 @@
+body {
+  background-color: lightblue;
+  text-align: center;
+  margin: 0;
+}
+h1 {
+  color: white;
+  font-size: 40px;
+  background-image: url("Yoy.png");
+  background-size: cover;
+  background-position: center;
+  padding: 60px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-shadow: 2px 2px 4px black;
+}
+.daud {
+  display: inline-block;
+  animation: daud 12s linear infinite;
+}
+@keyframes daud {
+  from { transform: translateX(100vw); }
+  to { transform: translateX(-100%); }
+}
+button {
+  background-color: green;
+  color: white;
+  padding: 12px;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+#data h3 {
+  color: red;
+  font-size: 30px;
+  animation: flash 1s infinite;
+}
+@keyframes flash {
+  50% { opacity: 0; }
+}
+.nara {
+  background-color: darkred;
+  color: yellow;
+  font-size: 20px;
+  padding: 10px;
+  margin: 0;
+  animation: flash 2.5s infinite;
+}
