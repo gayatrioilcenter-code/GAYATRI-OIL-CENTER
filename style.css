@@ -4,6 +4,8 @@ body {
   margin: 0;
 }
 h1 {
+    padding: 120px 0;
+  background-size: cover;
   color: white;
   font-size: 40px;
   background-image: url("Yoy.png");
